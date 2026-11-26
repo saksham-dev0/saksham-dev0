@@ -4,9 +4,6 @@
 
 # Saksham Sharma
 
-### Built @ [Semolina AI](https://semolina.io) 
-
-[![Website](https://img.shields.io/badge/imsaksham.dev-000000?style=flat-square&logo=safari&logoColor=white)](https://imsaksham.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://linkedin.com/in/mrdsa04](https://www.linkedin.com/in/saksham-sharma-07656524b/))
 [![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/code_saksham)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/23610834/saksham-sharma)
