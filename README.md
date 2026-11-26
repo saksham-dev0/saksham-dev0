@@ -23,8 +23,7 @@
 
 ```yaml
 name: Saksham Sharma
-role: Founder
-company: Relayys.ai — Bengaluru, IN
+role: Full Stack Developer
 location: All over the place =)
 focus:
   - On-device & edge AI systems
